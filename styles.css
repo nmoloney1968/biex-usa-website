@@ -481,6 +481,8 @@ li {
 }
 
 @media (max-width: 680px) {
+  /* Mobile: keep the stacked header out of the way while scrolling. */
+  .site-header { position: static; }
   .container { width: min(var(--max), calc(100% - 28px)); }
   .hero-grid,
   .page-hero .container,
